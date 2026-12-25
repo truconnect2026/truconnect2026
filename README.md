@@ -8,16 +8,15 @@
 
 ## Robotics
 
-- **Design-to-fabrication pipeline.** My own tool: a concept becomes a mesh, then must pass 8 gates
-  (shell, unwrap, swing, stack, clash, join, wire, look) before a print pack is written. Python,
-  build123d, STEP/STL, cloud builds on GitHub Actions.
-- **Vesper.** A fox-shaped quadruped and the first robot through the full pipeline. v5 passes all
-  8 gates in CAD: 13.57 kg, 90 tool-free joints, 0 tight cable runs. Not printed yet.
-- **Clickpin.** A tool-free locking joint printed as one TPU part, shared by all my designs, with
-  a parametric generator and a finite element check.
-- **LW-99.** A NEO-class humanoid in design, planned for two desktop machines and no mould tooling.
+- **Blemmi (LW-99B).** My full-size home humanoid that folds into a box, planned for desktop printers.
+  5 ft 3 in standing, 23 x 27 x 25 in folded, 21 joint motors. In CAD, the fold runs clean with 517 parts.
+- **HFJ-1.** A printed joint without a harmonic drive: 8:1 two-disc cycloidal gearbox and a cord drive.
+- **Clickpin.** A tool-free locking joint printed as one TPU part, rated by finite element analysis.
 
-Pictures, the version history and the source of every number: **[scrylith.com/robots](https://scrylith.com/robots)**
+Status: CAD, calculation and simulation. Nothing is printed or powered yet; bench tests are next.
+AI agents write most of the CAD code under my direction.
+
+Pictures, open faults and the source of every number: **[scrylith.com/robots](https://scrylith.com/robots)**
 
 ## Software
 
@@ -29,10 +28,10 @@ Supabase/Postgres, Stripe, Claude API in the scan pipeline. Live at [loot.works]
 
 ## Tech
 
-**Robot design** — Python CAD (build123d) · STEP/STL · design for FDM and 3-axis CNC  
-**Languages** — Python · TypeScript  
-**Web** — React · Next.js · Node · FastAPI · PostgreSQL · Docker · AWS  
-**Applied AI** — LLM APIs · agents · RAG
+**Robot design** — Python CAD (build123d) · STEP/STL · design for 3D printing  
+**Languages** — TypeScript · Python (with AI agents)  
+**Web** — React · Next.js · Node · PostgreSQL · Supabase · Stripe  
+**Applied AI** — LLM APIs · agents · MCP servers
 
 ---
 
